@@ -12,7 +12,7 @@
   <a href="https://nzamuwe.com"><img src="https://img.shields.io/badge/Portfolio-nzamuwe.com-059669?style=flat-square&labelColor=161b22&logo=googlechrome&logoColor=10b981" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/princenzmw/"><img src="https://img.shields.io/badge/LinkedIn-princenzmw-0A66C2?style=flat-square&labelColor=161b22&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTQuOTggMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01ek0zIDloNHYxMkgzVjl6bTcgMGgzLjh2MS43aC4xYy41LTEgMS44LTIgMy43LTIgNCAwIDQuNyAyLjYgNC43IDZWMjFoLTR2LTUuNWMwLTEuMyAwLTMtMS44LTNzLTIuMSAxLjQtMi4xIDIuOVYyMWgtNFY5eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>
   <a href="mailto:prince@nzamuwe.com"><img src="https://img.shields.io/badge/Email-prince@nzamuwe.com-0284c7?style=flat-square&labelColor=161b22&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
-  <a href="https://orcid.org/0009-0003-0946-0997"><img src="https://img.shields.io/badge/ORCID-0009--0003--0946--0997-21262d?style=flat-square&labelColor=161b22&logo=orcid&logoColor=A6CE39" alt="ORCID" /></a>
+  <a href="https://orcid.org/0009-0003-0946-0097"><img src="https://img.shields.io/badge/ORCID-0009--0003--0946--0097-21262d?style=flat-square&labelColor=161b22&logo=orcid&logoColor=A6CE39" alt="ORCID" /></a>
 </p>
 
 <p align="center">
