@@ -135,16 +135,16 @@ Mastercard Foundation Scholar in BSc Data Science &amp; Analytics at USIU-Africa
   <tr>
     <td width="63%" valign="middle" align="center">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=princenzmw&bg_color=0d1117&color=e6edf3&line=10b981&point=38bdf8&area=true&area_color=10b981&hide_border=true&custom_title=30-Day%20Contribution%20Activity" />
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=princenzmw&bg_color=ffffff&color=0f172a&line=059669&point=0284c7&area=true&area_color=10b981&hide_border=true&custom_title=30-Day%20Contribution%20Activity" />
-        <img src="https://github-readme-activity-graph.vercel.app/graph?username=princenzmw&bg_color=0d1117&color=e6edf3&line=10b981&point=38bdf8&area=true&area_color=10b981&hide_border=true&custom_title=30-Day%20Contribution%20Activity" alt="30-Day Contribution Activity Graph" width="100%" />
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
+        <img src="./assets/activity-dark.svg" alt="30-Day Contribution Activity Graph" width="100%" />
       </picture>
     </td>
     <td width="37%" valign="middle" align="center">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=princenzmw&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=f0f6fc&text_color=c9d1d9" />
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=princenzmw&layout=compact&langs_count=6&hide_border=true&bg_color=ffffff&title_color=0f172a&text_color=334155" />
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=princenzmw&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=f0f6fc&text_color=c9d1d9" alt="Most Used Languages" width="100%" />
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg" />
+        <img src="./assets/langs-dark.svg" alt="Most Used Languages" width="100%" />
       </picture>
     </td>
   </tr>
