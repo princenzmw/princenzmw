@@ -97,14 +97,33 @@ Mastercard Foundation Scholar in BSc Data Science &amp; Analytics at USIU-Africa
 </table>
 
 <details>
-  <summary>More Public Projects (Time-Series, Vector Search, Web3, and Multi-Agent Systems)</summary>
+  <summary>More Public Projects (QR Prepress, Hybrid AI, Mainframe, Vector Search &amp; Web3)</summary>
 
 | Project | Summary | Stack | Link |
 | :--- | :--- | :--- | :--- |
+| [NuktaQR](https://github.com/princenzmw/nuktaqr) | Dynamic QR studio with boolean-unioned SVG 1.1, DeviceCMYK prepress PDF exports, R2 uploads, and a 7-tool MCP server. | TypeScript, Next.js, Cloudflare Workers, PostgreSQL | [Live App](https://nuktaqr.vercel.app) · [Source](https://github.com/princenzmw/nuktaqr) |
+| [SokoMind](https://github.com/princenzmw/sokomind-hybrid) | Privacy-first hybrid retail ledger parsing Swahili, Sheng, and English via Gemini Nano with PII masking before cloud fallback. | TypeScript, React, Firebase AI Logic, Gemini Nano | [Live App](https://sokomind-hybrid-2026.web.app) · [Source](https://github.com/princenzmw/sokomind-hybrid) |
+| [NecroBOL](https://github.com/princenzmw/necrobol-kiroween) | Browser IBM 3270 workbench with zero-eval COBOL-85 interpreter, static bug detector, TypeScript/Python transpiler, and MCP server. | TypeScript, COBOL-85, React, MCP SDK | [Live App](https://necrobol-kiroween-2026.web.app) · [Source](https://github.com/princenzmw/necrobol-kiroween) |
 | [grid-ops-search](https://github.com/princenzmw/grid-ops-search) | Hybrid semantic and time-series search joining maintenance notes and telemetry in SQL. | Python, PostgreSQL, TimescaleDB, pgvectorscale | [Source](https://github.com/princenzmw/grid-ops-search) |
 | [VoltStream](https://github.com/princenzmw/voltstream) | Real-time power-grid telemetry simulator and Streamlit monitor backed by TimescaleDB hypertables. | Python, TimescaleDB, Streamlit, Plotly | [Source](https://github.com/princenzmw/voltstream) |
 | [Tiririka](https://github.com/princenzmw/tiririka) | Pay-per-litre water kiosk protocol using off-chain Ed25519 Solana payment channels. | TypeScript, Next.js, Solana, Anchor | [Live App](https://tiririka.vercel.app) · [Source](https://github.com/princenzmw/tiririka) |
 | [EduFaster-AI](https://github.com/princenzmw/EduFaster-AI) | Multi-agent Python basics tutor routing explainer, quiz, and review nodes via LangGraph. | Python, LangGraph, Gemini, Streamlit | [Source](https://github.com/princenzmw/EduFaster-AI) |
+
+</details>
+
+<details>
+  <summary>Upstream Open-Source Pull Requests (4 Merged, 4 CI-Passing Open)</summary>
+
+| Repository | PR | Change | Status |
+| :--- | :--- | :--- | :--- |
+| `translate/translate` | [#6776](https://github.com/translate/translate/pull/6776) | WebExtension JSON personality and extracted comments in `json2po` | Merged |
+| `translate/translate` | [#6775](https://github.com/translate/translate/pull/6775) | Custom translatable HTML attributes via `data-translate-attribute` | Merged |
+| `arnaudmiribel/streamlit-extras` | [#422](https://github.com/arnaudmiribel/streamlit-extras/pull/422) | Resolve `npm.cmd` reliably on Windows component builds | Merged |
+| `translate/translate` | [#6766](https://github.com/translate/translate/pull/6766) | Deterministic frequency sorting in `poterminology` | Merged |
+| `py-pdf/pypdf` | [#4640](https://github.com/py-pdf/pypdf/pull/4640) | Strict mypy type checking across actions, annotations, and protocols tests | Open · CI green |
+| `narwhals-dev/narwhals` | [#4212](https://github.com/narwhals-dev/narwhals/pull/4212) | Preserve leading NaN in PyArrow `cum_max` and `cum_min` | Open · CI green |
+| `vega/altair` | [#4202](https://github.com/vega/altair/pull/4202) | Validate 2-element sequence bounds in `selection_interval` | Open · CI green |
+| `arnaudmiribel/streamlit-extras` | [#421](https://github.com/arnaudmiribel/streamlit-extras/pull/421) | Optional `sort` parameter to preserve insertion order in `directory_tree` | Open · CI green |
 
 </details>
 
