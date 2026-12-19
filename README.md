@@ -112,16 +112,17 @@ Mastercard Foundation Scholar in BSc Data Science &amp; Analytics at USIU-Africa
 </details>
 
 <details>
-  <summary>Upstream Open-Source Pull Requests (4 Merged, 4 CI-Passing Open)</summary>
+  <summary>Upstream Open-Source Pull Requests (5 Merged, 4 Open)</summary>
 
 | Repository | PR | Change | Status |
 | :--- | :--- | :--- | :--- |
+| `apache/iceberg-python` | [#4888](https://github.com/apache/iceberg-python/pull/4888) | Use `builtins.type[...]` for `as_bound` return annotations (20 `# type: ignore` removed) | Merged |
 | `translate/translate` | [#6776](https://github.com/translate/translate/pull/6776) | WebExtension JSON personality and extracted comments in `json2po` | Merged |
 | `translate/translate` | [#6775](https://github.com/translate/translate/pull/6775) | Custom translatable HTML attributes via `data-translate-attribute` | Merged |
 | `arnaudmiribel/streamlit-extras` | [#422](https://github.com/arnaudmiribel/streamlit-extras/pull/422) | Resolve `npm.cmd` reliably on Windows component builds | Merged |
 | `translate/translate` | [#6766](https://github.com/translate/translate/pull/6766) | Deterministic frequency sorting in `poterminology` | Merged |
-| `py-pdf/pypdf` | [#4640](https://github.com/py-pdf/pypdf/pull/4640) | Strict mypy type checking across actions, annotations, and protocols tests | Open · CI green |
-| `narwhals-dev/narwhals` | [#4212](https://github.com/narwhals-dev/narwhals/pull/4212) | Preserve leading NaN in PyArrow `cum_max` and `cum_min` | Open · CI green |
+| `py-pdf/pypdf` | [#4640](https://github.com/py-pdf/pypdf/pull/4640) | Strict mypy type checking across actions, annotations, and protocols tests | Open · CI green · re-review pending |
+| `narwhals-dev/narwhals` | [#4212](https://github.com/narwhals-dev/narwhals/pull/4212) | Preserve leading NaN in PyArrow `cum_max` and `cum_min` | Open · Awaiting CI |
 | `vega/altair` | [#4202](https://github.com/vega/altair/pull/4202) | Validate 2-element sequence bounds in `selection_interval` | Open · CI green |
 | `arnaudmiribel/streamlit-extras` | [#421](https://github.com/arnaudmiribel/streamlit-extras/pull/421) | Optional `sort` parameter to preserve insertion order in `directory_tree` | Open · CI green |
 
