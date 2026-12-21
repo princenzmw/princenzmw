@@ -112,10 +112,13 @@ Mastercard Foundation Scholar in BSc Data Science &amp; Analytics at USIU-Africa
 </details>
 
 <details>
-  <summary>Upstream Open-Source Pull Requests (5 Merged, 4 Open)</summary>
+  <summary>Upstream Open-Source Pull Requests (8 Merged, 4 Open)</summary>
 
 | Repository | PR | Change | Status |
 | :--- | :--- | :--- | :--- |
+| `apache/iceberg-python` | [#4931](https://github.com/apache/iceberg-python/pull/4931) | Use `builtins.list` where class methods shadow `list` (4 files) | Merged |
+| `apache/iceberg-python` | [#4932](https://github.com/apache/iceberg-python/pull/4932) | Remove ignored `parent_snapshot_id` argument from `SetSnapshotRefUpdate` | Merged |
+| `apache/iceberg-python` | [#4937](https://github.com/apache/iceberg-python/pull/4937) | Cast catalog `format_version` to `TableVersion` and drop redundant `# type: ignore` | Merged |
 | `apache/iceberg-python` | [#4888](https://github.com/apache/iceberg-python/pull/4888) | Use `builtins.type[...]` for `as_bound` return annotations (20 `# type: ignore` removed) | Merged |
 | `translate/translate` | [#6776](https://github.com/translate/translate/pull/6776) | WebExtension JSON personality and extracted comments in `json2po` | Merged |
 | `translate/translate` | [#6775](https://github.com/translate/translate/pull/6775) | Custom translatable HTML attributes via `data-translate-attribute` | Merged |

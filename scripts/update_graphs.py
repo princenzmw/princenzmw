@@ -34,8 +34,8 @@ THEMES = {
 }
 
 QUERY = """
-query {
-  viewer {
+query($login: String!) {
+  user(login: $login) {
     contributionsCollection {
       contributionCalendar {
         weeks {
@@ -46,9 +46,8 @@ query {
         }
       }
     }
-    repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
+    repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
       nodes {
-        isPrivate
         languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
           edges {
             size
@@ -62,12 +61,12 @@ query {
 """
 
 
-def fetch_graphql() -> dict:
+def fetch_graphql(login: str) -> dict:
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     if token:
         req = urllib.request.Request(
             "https://api.github.com/graphql",
-            data=json.dumps({"query": QUERY}).encode("utf-8"),
+            data=json.dumps({"query": QUERY, "variables": {"login": login}}).encode("utf-8"),
             headers={
                 "Authorization": f"Bearer {token}",
                 "Content-Type": "application/json",
@@ -76,7 +75,10 @@ def fetch_graphql() -> dict:
         )
         with urllib.request.urlopen(req, timeout=30) as resp:
             return json.loads(resp.read().decode("utf-8"))
-    out = subprocess.check_output(["gh", "api", "graphql", "-f", f"query={QUERY}"], text=True)
+    out = subprocess.check_output(
+        ["gh", "api", "graphql", "-F", f"login={login}", "-f", f"query={QUERY}"],
+        text=True,
+    )
     return json.loads(out)
 
 
@@ -169,7 +171,11 @@ def build_langs_svg(top_langs: list[tuple[str, int, str]], theme_name: str) -> s
 
 
 def main() -> None:
-    data = fetch_graphql()["data"]["viewer"]
+    login = os.environ.get("GITHUB_LOGIN", "princenzmw")
+    payload = fetch_graphql(login)
+    if "data" not in payload or not payload["data"].get("user"):
+        raise RuntimeError(f"GitHub GraphQL query failed for {login}: {payload}")
+    data = payload["data"]["user"]
     days = [
         d
         for w in data["contributionsCollection"]["contributionCalendar"]["weeks"]
@@ -178,8 +184,6 @@ def main() -> None:
 
     langs: dict[str, tuple[int, str]] = {}
     for repo in data["repositories"]["nodes"]:
-        if repo.get("isPrivate"):
-            continue
         for edge in repo["languages"]["edges"]:
             name = edge["node"]["name"]
             color = edge["node"]["color"] or "#8b949e"
