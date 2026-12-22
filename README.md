@@ -3,13 +3,14 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-      <img alt="Prince Nzamuwe, Data Science and ML Engineering Student" src="./assets/hero-dark.svg" width="100%" />
+      <img alt="Prince Nzamuwe, Founder of MeritVane, Data Scientist and ML Engineer" src="./assets/hero-dark.svg" width="100%" />
     </picture>
   </a>
 </div>
 
 <p align="center">
   <a href="https://nzamuwe.com"><img src="https://img.shields.io/badge/Portfolio-nzamuwe.com-059669?style=flat-square&labelColor=161b22&logo=googlechrome&logoColor=10b981" alt="Portfolio" /></a>
+  <a href="https://meritvane.com"><img src="https://img.shields.io/badge/MeritVane-meritvane.com-2563eb?style=flat-square&labelColor=161b22&logo=cloudflare&logoColor=F38020" alt="MeritVane" /></a>
   <a href="https://www.linkedin.com/in/princenzmw/"><img src="https://img.shields.io/badge/LinkedIn-princenzmw-0A66C2?style=flat-square&labelColor=161b22&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTQuOTggMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01ek0zIDloNHYxMkgzVjl6bTcgMGgzLjh2MS43aC4xYy41LTEgMS44LTIgMy43LTIgNCAwIDQuNyAyLjYgNC43IDZWMjFoLTR2LTUuNWMwLTEuMyAwLTMtMS44LTNzLTIuMSAxLjQtMi4xIDIuOVYyMWgtNFY5eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>
   <a href="mailto:prince@nzamuwe.com"><img src="https://img.shields.io/badge/Email-prince@nzamuwe.com-0284c7?style=flat-square&labelColor=161b22&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
   <a href="https://orcid.org/0009-0003-0946-0097"><img src="https://img.shields.io/badge/ORCID-0009--0003--0946--0097-21262d?style=flat-square&labelColor=161b22&logo=orcid&logoColor=A6CE39" alt="ORCID" /></a>
@@ -21,7 +22,29 @@
   <img src="https://img.shields.io/badge/USIU--Africa-Mastercard%20Foundation%20Scholar-21262d?style=flat-square&labelColor=161b22" alt="USIU-Africa Mastercard Foundation Scholar" />
 </p>
 
-Mastercard Foundation Scholar in BSc Data Science &amp; Analytics at USIU-Africa, previously trained in the Andela Technical Leadership Program (ATLP) and ALX Software Engineering Foundations. Every project below ships with reproducible pipelines, automated tests, or benchmark reconciliation against primary data.
+Founder of <a href="https://meritvane.com">MeritVane</a> and Mastercard Foundation Scholar in BSc Data Science &amp; Analytics at USIU-Africa, trained in the Andela Technical Leadership Program (ATLP) and ALX Software Engineering Foundations. Every project below ships with live deployments, reproducible pipelines, automated tests, or benchmark reconciliation against primary data.
+
+<h2>Live Platforms &amp; Protocols</h2>
+
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <p><strong>MeritVane</strong></p>
+      <p>Pay-transparent remote hiring platform enforcing annual pay ranges, legal hiring regions, 30-day freshness crons, capped proof-of-work apps, Paystack billing, and Supabase RLS.</p>
+      <p><a href="https://meritvane.com">meritvane.com</a> · Private repo</p>
+    </td>
+    <td width="33%" valign="top">
+      <p><strong>NuktaQR</strong></p>
+      <p>Dynamic QR studio with boolean-unioned SVG 1.1, DeviceCMYK prepress PDF exports, R2 uploads, edge redirects, and a 7-tool MCP server (35 tests passing).</p>
+      <p><a href="https://qr.nzamuwe.com">qr.nzamuwe.com</a> · <a href="https://github.com/princenzmw/nuktaqr">Source</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <p><strong>SokoRelay</strong></p>
+      <p>Four-origin Open Agentic Web procurement desk backed by 233 Kenyan food markets (World Bank RTFP), browser-only <code>sly_data</code> vaults, ECDSA receipts, and a 5-tool MCP Worker.</p>
+      <p><a href="https://sokorelay.pages.dev">sokorelay.pages.dev</a> · <a href="https://github.com/princenzmw/sokorelay">Source</a></p>
+    </td>
+  </tr>
+</table>
 
 <h2><img src="./assets/icons/projects.svg" width="18" height="18" alt="" /> Selected Projects</h2>
 
@@ -97,11 +120,10 @@ Mastercard Foundation Scholar in BSc Data Science &amp; Analytics at USIU-Africa
 </table>
 
 <details>
-  <summary>More Public Projects (QR Prepress, Hybrid AI, Mainframe, Vector Search &amp; Web3)</summary>
+  <summary>More Public Projects (Hybrid AI, Mainframe, Vector Search &amp; Web3)</summary>
 
 | Project | Summary | Stack | Link |
 | :--- | :--- | :--- | :--- |
-| [NuktaQR](https://github.com/princenzmw/nuktaqr) | Dynamic QR studio with boolean-unioned SVG 1.1, DeviceCMYK prepress PDF exports, R2 uploads, and a 7-tool MCP server. | TypeScript, Next.js, Cloudflare Workers, PostgreSQL | [Live App](https://nuktaqr.vercel.app) · [Source](https://github.com/princenzmw/nuktaqr) |
 | [SokoMind](https://github.com/princenzmw/sokomind-hybrid) | Privacy-first hybrid retail ledger parsing Swahili, Sheng, and English via Gemini Nano with PII masking before cloud fallback. | TypeScript, React, Firebase AI Logic, Gemini Nano | [Live App](https://sokomind-hybrid-2026.web.app) · [Source](https://github.com/princenzmw/sokomind-hybrid) |
 | [NecroBOL](https://github.com/princenzmw/necrobol-kiroween) | Browser IBM 3270 workbench with zero-eval COBOL-85 interpreter, static bug detector, TypeScript/Python transpiler, and MCP server. | TypeScript, COBOL-85, React, MCP SDK | [Live App](https://necrobol-kiroween-2026.web.app) · [Source](https://github.com/princenzmw/necrobol-kiroween) |
 | [grid-ops-search](https://github.com/princenzmw/grid-ops-search) | Hybrid semantic and time-series search joining maintenance notes and telemetry in SQL. | Python, PostgreSQL, TimescaleDB, pgvectorscale | [Source](https://github.com/princenzmw/grid-ops-search) |
@@ -112,22 +134,23 @@ Mastercard Foundation Scholar in BSc Data Science &amp; Analytics at USIU-Africa
 </details>
 
 <details>
-  <summary>Upstream Open-Source Pull Requests (8 Merged, 4 Open)</summary>
+  <summary>Upstream Open-Source Pull Requests (9 Merged, 4 Open)</summary>
 
 | Repository | PR | Change | Status |
 | :--- | :--- | :--- | :--- |
 | `apache/iceberg-python` | [#4931](https://github.com/apache/iceberg-python/pull/4931) | Use `builtins.list` where class methods shadow `list` (4 files) | Merged |
 | `apache/iceberg-python` | [#4932](https://github.com/apache/iceberg-python/pull/4932) | Remove ignored `parent_snapshot_id` argument from `SetSnapshotRefUpdate` | Merged |
 | `apache/iceberg-python` | [#4937](https://github.com/apache/iceberg-python/pull/4937) | Cast catalog `format_version` to `TableVersion` and drop redundant `# type: ignore` | Merged |
+| `cognizant-ai-labs/agentic-web` | [#282](https://github.com/cognizant-ai-labs/agentic-web/pull/282) | Add SokoRelay network to `docs/agentic_websites.md` | Merged |
 | `apache/iceberg-python` | [#4888](https://github.com/apache/iceberg-python/pull/4888) | Use `builtins.type[...]` for `as_bound` return annotations (20 `# type: ignore` removed) | Merged |
 | `translate/translate` | [#6776](https://github.com/translate/translate/pull/6776) | WebExtension JSON personality and extracted comments in `json2po` | Merged |
 | `translate/translate` | [#6775](https://github.com/translate/translate/pull/6775) | Custom translatable HTML attributes via `data-translate-attribute` | Merged |
 | `arnaudmiribel/streamlit-extras` | [#422](https://github.com/arnaudmiribel/streamlit-extras/pull/422) | Resolve `npm.cmd` reliably on Windows component builds | Merged |
 | `translate/translate` | [#6766](https://github.com/translate/translate/pull/6766) | Deterministic frequency sorting in `poterminology` | Merged |
-| `py-pdf/pypdf` | [#4640](https://github.com/py-pdf/pypdf/pull/4640) | Strict mypy type checking across actions, annotations, and protocols tests | Open · CI green · re-review pending |
+| `vega/altair` | [#4202](https://github.com/vega/altair/pull/4202) | Validate 2-element sequence in `selection_interval` and distinguish continuous vs categorical scales | Open · 13/13 CI · re-review pending |
+| `py-pdf/pypdf` | [#4640](https://github.com/py-pdf/pypdf/pull/4640) | Strict mypy type checking across actions, annotations, and protocols tests | Open · 20/21 CI · re-review pending |
 | `narwhals-dev/narwhals` | [#4212](https://github.com/narwhals-dev/narwhals/pull/4212) | Preserve leading NaN in PyArrow `cum_max` and `cum_min` | Open · Awaiting CI |
-| `vega/altair` | [#4202](https://github.com/vega/altair/pull/4202) | Validate 2-element sequence bounds in `selection_interval` | Open · CI green |
-| `arnaudmiribel/streamlit-extras` | [#421](https://github.com/arnaudmiribel/streamlit-extras/pull/421) | Optional `sort` parameter to preserve insertion order in `directory_tree` | Open · CI green |
+| `arnaudmiribel/streamlit-extras` | [#421](https://github.com/arnaudmiribel/streamlit-extras/pull/421) | Optional `sort` parameter to preserve insertion order in `directory_tree` | Open · 6/6 CI |
 
 </details>
 
