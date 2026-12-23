@@ -134,10 +134,12 @@ Founder of <a href="https://meritvane.com">MeritVane</a> and Mastercard Foundati
 </details>
 
 <details>
-  <summary>Upstream Open-Source Pull Requests (9 Merged, 4 Open)</summary>
+  <summary>Upstream Open-Source Pull Requests (11 Merged, 3 Open)</summary>
 
 | Repository | PR | Change | Status |
 | :--- | :--- | :--- | :--- |
+| `py-pdf/pypdf` | [#4640](https://github.com/py-pdf/pypdf/pull/4640) | Strict mypy type checking across actions, annotations, and protocols tests | Merged |
+| `apache/iceberg-python` | [#4984](https://github.com/apache/iceberg-python/pull/4984) | Enable ruff `RSE` and `FLY` rules and fix 7 violations (6 files) | Merged |
 | `apache/iceberg-python` | [#4931](https://github.com/apache/iceberg-python/pull/4931) | Use `builtins.list` where class methods shadow `list` (4 files) | Merged |
 | `apache/iceberg-python` | [#4932](https://github.com/apache/iceberg-python/pull/4932) | Remove ignored `parent_snapshot_id` argument from `SetSnapshotRefUpdate` | Merged |
 | `apache/iceberg-python` | [#4937](https://github.com/apache/iceberg-python/pull/4937) | Cast catalog `format_version` to `TableVersion` and drop redundant `# type: ignore` | Merged |
@@ -148,7 +150,6 @@ Founder of <a href="https://meritvane.com">MeritVane</a> and Mastercard Foundati
 | `arnaudmiribel/streamlit-extras` | [#422](https://github.com/arnaudmiribel/streamlit-extras/pull/422) | Resolve `npm.cmd` reliably on Windows component builds | Merged |
 | `translate/translate` | [#6766](https://github.com/translate/translate/pull/6766) | Deterministic frequency sorting in `poterminology` | Merged |
 | `vega/altair` | [#4202](https://github.com/vega/altair/pull/4202) | Validate 2-element sequence in `selection_interval` and distinguish continuous vs categorical scales | Open · 13/13 CI · re-review pending |
-| `py-pdf/pypdf` | [#4640](https://github.com/py-pdf/pypdf/pull/4640) | Strict mypy type checking across actions, annotations, and protocols tests | Open · 20/21 CI · re-review pending |
 | `narwhals-dev/narwhals` | [#4212](https://github.com/narwhals-dev/narwhals/pull/4212) | Preserve leading NaN in PyArrow `cum_max` and `cum_min` | Open · Awaiting CI |
 | `arnaudmiribel/streamlit-extras` | [#421](https://github.com/arnaudmiribel/streamlit-extras/pull/421) | Optional `sort` parameter to preserve insertion order in `directory_tree` | Open · 6/6 CI |
 
