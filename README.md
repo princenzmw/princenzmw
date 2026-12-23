@@ -30,8 +30,8 @@ Founder of <a href="https://meritvane.com">MeritVane</a> and Mastercard Foundati
   <tr>
     <td width="33%" valign="top">
       <p><strong>MeritVane</strong></p>
-      <p>Pay-transparent remote hiring platform enforcing annual pay ranges, legal hiring regions, 30-day freshness crons, capped proof-of-work apps, Paystack billing, and Supabase RLS.</p>
-      <p><a href="https://meritvane.com">meritvane.com</a> · Private repo</p>
+      <p>Pay-transparent remote hiring platform with 30-day freshness crons, capped proof-of-work apps, daily ATS Ghost Radar, 2026 Pay Oracle, GitHub-verified Builder Cards, and a 4-tool MCP server.</p>
+      <p><a href="https://meritvane.com">meritvane.com</a> · <a href="https://meritvane.com/radar">Radar</a> · <a href="https://meritvane.com/pay">Pay</a> · <a href="https://meritvane.com/builders">Builders</a> · <a href="https://meritvane.com/api/mcp">MCP</a><br />Private repo · Supabase RLS + Paystack</p>
     </td>
     <td width="33%" valign="top">
       <p><strong>NuktaQR</strong></p>
